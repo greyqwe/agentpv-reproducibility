@@ -1,2 +1,5 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+*.json -text
+*.onnx -text
+*.py -text
+*.zip -text
+**/BUDGET_SHA256.txt -text

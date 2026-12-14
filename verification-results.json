@@ -1,0 +1,55 @@
+{
+  "expected": 216,
+  "recorded": 216,
+  "remaining": 0,
+  "by_backend_condition": {
+    "cloud": {
+      "two_mechanism_method": {
+        "recorded": 36,
+        "completed": 27,
+        "timeouts": 0,
+        "fallbacks": 9,
+        "responses_without_fingerprint": 0
+      },
+      "unconstrained_generation": {
+        "recorded": 36,
+        "completed": 36,
+        "timeouts": 0,
+        "fallbacks": 0,
+        "responses_without_fingerprint": 0
+      },
+      "no_retrieval_baseline": {
+        "recorded": 36,
+        "completed": 36,
+        "timeouts": 0,
+        "fallbacks": 0,
+        "responses_without_fingerprint": 0
+      }
+    },
+    "local": {
+      "two_mechanism_method": {
+        "recorded": 36,
+        "completed": 31,
+        "timeouts": 0,
+        "fallbacks": 5
+      },
+      "unconstrained_generation": {
+        "recorded": 36,
+        "completed": 36,
+        "timeouts": 0,
+        "fallbacks": 0
+      },
+      "no_retrieval_baseline": {
+        "recorded": 36,
+        "completed": 36,
+        "timeouts": 0,
+        "fallbacks": 0
+      }
+    }
+  },
+  "frozen_fixtures": 36,
+  "replayed_claim_audits": {
+    "first_responses": 72,
+    "repairs": 36
+  }
+}
